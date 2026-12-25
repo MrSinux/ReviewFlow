@@ -27,7 +27,7 @@ const DevelopedByFooter: React.FC = () => {
       <span className="block text-center">
         Developed by{' '}
         <a
-          href="https://sinuxconsulting.com"
+          href="https://www.sinuxgroup.com/consulting"
           target="_blank"
           rel="noreferrer"
           className="text-blue-500 hover:text-blue-700 hover:underline transition-colors"

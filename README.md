@@ -16,10 +16,10 @@
 </p>
 
 **ReviewFlow** routed customer ratings: happy customers to Google, everyone else to a private feedback inbox.\
-It ran as part of [Sinux Consulting](https://sinuxconsulting.com)'s review and reputation management service for businesses in Malaysia and the US.\
+It ran as part of [Sinux Consulting](https://www.sinuxgroup.com/consulting)'s review and reputation management service for businesses in Malaysia and the US.\
 Multi-tenant: a branded portal for each business, plus an agency control center with onboarding and impersonation.\
 Built with React 19, TypeScript and Vite on Supabase (Postgres with row level security, Auth, Realtime, Edge Functions), hosted on Vercel.\
-Now retired and kept as a reference project: it runs out of the box on built-in demo data, with no database or setup ([live demo](https://reviewflow-mrsinux.vercel.app)).
+Now retired and kept as a reference project: it runs out of the box on built-in demo data, with no database or setup ([live demo](https://reviewflow-mrsinux.vercel.app), [case study](https://www.sinuxgroup.com/reviewflow)).
 
 ## How it works
 
@@ -372,7 +372,7 @@ The main design choices and their trade-offs are written up in [DECISIONS.md](DE
 
 ## Credits
 
-Designed and built by **[Lohan Ramachandran](https://lohansinux.com)** at **[Sinux Consulting](https://sinuxconsulting.com)**.
+Designed and built by **[Lohan Ramachandran](https://lohansinux.com)** at **[Sinux Consulting](https://www.sinuxgroup.com/consulting)**.
 
 ## License
 
